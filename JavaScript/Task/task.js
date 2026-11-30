@@ -198,86 +198,91 @@ let arr=[10,20,30,40]
 console.log(arr.reverse());
 
 //* // 8>remove duplicate values from Array.
-let arr1=[10,20,20,30,40,50,60,10,20,30]
-let set=[...new Set(arr1)]
-console.log(set);
+// let arr1=[10,20,20,30,40,50,60,10,20,30]
+// let set=[...new Set(arr1)]
+// console.log(set);
 
-//* // 9>String-Palindrome 
-function isPalindrome(str)
-{
-         let rev=str.split("").reverse("").join("")
-         if(str==rev)
-         {
-                console.log("Given string is palindrome")
-         }
-         else{
-                console.log("Given string is not a palindrome")
-         }
-}
-isPalindrome("nitin")
-isPalindrome("ram")
-isPalindrome("KanaK")
+// //* // 9>String-Palindrome 
+// function isPalindrome(str)
+// {
+//          let rev=str.split("").reverse("").join("")
+//          if(str==rev)
+//          {
+//                 console.log("Given string is palindrome")
+//          }
+//          else{
+//                 console.log("Given string is not a palindrome")
+//          }
+// }
+// isPalindrome("nitin")
+// isPalindrome("ram")
+// isPalindrome("KanaK")
 
-//* // 10>Number Palindrome
-let no=121;
-let rev=0;
-let copy=no;
-while(no!=0)
+// //* // 10>Number Palindrome
+// let no=121;
+// let rev=0;
+// let copy=no;
+// while(no!=0)
+// {
+// let rem=no%10;
+// rev=rev*10+rem;
+// no=Math.floor(no/10);
+// }
+// if(copy==rev)
+// {
+// console.log("No is palindrome")
+// }
+// else
+// {
+// console.log("No is not Palindrome")
+// }
+// //* //11> Prime Number
+// let num=5
+// let count=0
+// for(let i=1;i<=num;i++)
+// {
+//         if(num%i==0)
+//         {
+//                 count++;        
+//         }
+// }       if(count==2)
+//         {
+//                 console.log(`${num} is a prime number`)
+//         }
+//         else
+//         {
+//                  console.log(`${num} is  not a prime number`)
+//         }
+// //* // 12> vowels count.
+//         let str = "Harshini";
+//         let matches = str.match(/[aeiou]/gi);
+//         if(matches){
+//         console.log(matches);
+//         console.log(matches.length);
+//         }
+//         else{
+//         console.log("No vowels Found");       
+//         console.log("0 Vowels");
+//         }
+// // * // 13>find the order of Occurence of a letter in a word.
+//         let Word="Harshini"
+//         Word=Word.toLowerCase();
+//         let cnt={};
+//         for(let i=0;i<Word.length;i++)
+//         {
+//                 let ch=Word[i];
+//                 if(cnt[ch])
+//                 {
+//                         cnt[ch]++;
+//                 }
+//                 else{
+//                         cnt[ch]=1;
+//                     }
+//         }
+//         console.log(cnt);
+//* 14>Write a JavaScript program that prints a multiplication table for a given number using printf formatting.
+let no=5;
+for(i=1;i<=10;i++)
 {
-let rem=no%10;
-rev=rev*10+rem;
-no=Math.floor(no/10);
+        console.log(`${no} * ${i} = ${no*i}`);
 }
-if(copy==rev)
-{
-console.log("No is palindrome")
-}
-else
-{
-console.log("No is not Palindrome")
-}
-//* //11> Prime Number
-let num=5
-let count=0
-for(let i=1;i<=num;i++)
-{
-        if(num%i==0)
-        {
-                count++;        
-        }
-}       if(count==2)
-        {
-                console.log(`${num} is a prime number`)
-        }
-        else
-        {
-                 console.log(`${num} is  not a prime number`)
-        }
-//* // 12> vowels count.
-        let str = "Harshini";
-        let matches = str.match(/[aeiou]/gi);
-        if(matches){
-        console.log(matches);
-        console.log(matches.length);
-        }
-        else{
-        console.log("No vowels Found");       
-        console.log("0 Vowels");
-        }
-// * // 13>find the order of Occurence of a letter in a word.
-        let Word="Harshini"
-        Word=Word.toLowerCase();
-        let cnt={};
-        for(let i=0;i<Word.length;i++)
-        {
-                let ch=Word[i];
-                if(cnt[ch])
-                {
-                        cnt[ch]++;
-                }
-                else{
-                        cnt[ch]=1;
-                    }
-        }
-        console.log(cnt);
-        
