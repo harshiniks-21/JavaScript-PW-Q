@@ -280,9 +280,10 @@ console.log(arr.reverse());
 //                     }
 //         }
 //         console.log(cnt);
-//* 14>Write a JavaScript program that prints a multiplication table for a given number using printf formatting.
+//* 14>Write a JavaScript program that prints a multiplication table.
 let no=5;
 for(i=1;i<=10;i++)
 {
         console.log(`${no} * ${i} = ${no*i}`);
 }
+
