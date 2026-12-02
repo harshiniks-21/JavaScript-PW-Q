@@ -288,5 +288,5 @@ for(i=1;i<=10;i++)
 }
 //* 15>Write a program to remove duplicate characters from a string.
 let strr = "programming";
-let result = [...new Set(strr)].join("");
+let result = [...new Set(strr)].join("");//To convert the array back to a string we have to use join().
 console.log(result);
