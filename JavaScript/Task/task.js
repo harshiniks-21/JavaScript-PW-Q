@@ -286,4 +286,7 @@ for(i=1;i<=10;i++)
 {
         console.log(`${no} * ${i} = ${no*i}`);
 }
-
+//* 15>Write a program to remove duplicate characters from a string.
+let strr = "programming";
+let result = [...new Set(strr)].join("");
+console.log(result);
