@@ -287,6 +287,17 @@ for(i=1;i<=10;i++)
         console.log(`${no} * ${i} = ${no*i}`);
 }
 //* 15>Write a program to remove duplicate characters from a string.
-let strr = "programming";
-let result = [...new Set(strr)].join("");//To convert the array back to a string we have to use join().
-console.log(result);
+// let strr = "programming";
+// let result = [...new Set(strr)].join("");//To convert the array back to a string we have to use join().
+// console.log(result);
+//*16>Write a program to remove duplicate characters from a string without using set.
+let strrr = "programming";
+let resultt = "";
+
+for (let i = 0; i < strrr.length; i++) {
+    if (!resultt.includes(strrr[i])) {
+        resultt += strrr[i];
+    }
+}
+
+console.log(resultt);
