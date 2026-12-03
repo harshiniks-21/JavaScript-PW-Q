@@ -299,5 +299,10 @@ for (let i = 0; i < strrr.length; i++) {
         resultt += strrr[i];
     }
 }
-
 console.log(resultt);
+
+//*17> write a script to remove white space
+let w_s="         Hello World            "
+let ress=w_s.replace(/\s/g,"");
+console.log(ress);
+
